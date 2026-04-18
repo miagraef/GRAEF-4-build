@@ -1,0 +1,92 @@
+/* CSS written by Mia Graef*/
+
+/*GLOBAL STYLES (MOBILE FIRST) */
+
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 1rem;
+    padding: 1rem;
+    background-color: antiquewhite;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(61, 61, 61);
+}
+
+a {
+    text-decoration: none;
+    text-transform: uppercase;
+    line-height: 2;
+    color:rgb(61, 61, 61); 
+    font-style: oblique;
+}
+a:hover{
+    color: olive;
+    font-weight: bold;
+    font-size: large;
+    font-style: normal;
+}
+
+main {
+    background-color:rgb(61, 61, 61);
+    color: antiquewhite;
+    line-height: 1.5;
+    padding: 1rem;
+}
+
+ol {
+    background-color: antiquewhite;
+    color:rgb(61, 61, 61);
+}
+
+footer {
+    font-style: oblique;
+}
+
+@media screen and (min-width: 600px) {
+   body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.1fr 1fr;
+} 
+}
+
+@media screen and (min-width:1100px) {
+    body {
+        display: grid;
+        grid-template-columns: 0.5fr 1fr;
+        grid-template-rows: 0.1fr 1fr;
+    }
+    header {
+        display: flex;
+        grid-row: 1;
+        grid-column: 1;
+        margin: 1rem;
+        font-size: large;
+    }
+    nav {
+        display: flex;
+        padding: 0.5rem;
+        margin: 1rem;
+        grid-row: 2;
+        grid-column: 1;
+    }
+    main {
+        display: flex;
+        grid-row: 2;
+    }
+    #debut {
+        grid-column: 2;
+        margin: 2rem;
+        padding: 1rem;
+    }
+    #recent {
+        grid-column: 3;
+        margin: 2rem;
+        padding: 1rem;
+    }
+    footer {
+        display: flex;
+        grid-row: 3/4;
+        grid-column: 1;
+    }
+}
